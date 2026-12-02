@@ -1,0 +1,4771 @@
+fileFormatVersion: 2
+guid: 11f38b0aa319d054a88730fe4d18cc71
+importerOverride:
+  nativeImporterType: 2089858483
+  scriptedImporterType:
+    serializedVersion: 2
+    Hash: b10b55a1aa6a1aa32521bc0cab59632e
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: fc8e51e25c1048044bc7a4d0255609bf
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: Capa 253
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 778
+      y: 4
+      width: 196
+      height: 284
+    spriteID: 4cb793234cfe451448be45836b638cd8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 778, y: 4}
+    spritePosition: {x: 2509, y: 1088}
+  - name: Capa 252
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 881
+      y: 871
+      width: 41
+      height: 193
+    spriteID: 817a107a93401e34b8128b57c42ac117
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 881, y: 871}
+    spritePosition: {x: 2438, y: 1217}
+  - name: Capa 251
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 465
+      y: 709
+      width: 208
+      height: 145
+    spriteID: 15015ae34722bf24596ac52b1a11e3bc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 465, y: 709}
+    spritePosition: {x: 2238, y: 1203}
+  - name: Capa 250
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1257
+      y: 1376
+      width: 62
+      height: 124
+    spriteID: ec5ed19ee2340f14ea37e9a77a750188
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1257, y: 1376}
+    spritePosition: {x: 2445, y: 1084}
+  - name: Capa 249
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 755
+      y: 871
+      width: 55
+      height: 157
+    spriteID: a73aa17fc4f3517469d09a4b8978edac
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 755, y: 871}
+    spritePosition: {x: 2481, y: 920}
+  - name: Capa 248
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1828
+      y: 519
+      width: 139
+      height: 53
+    spriteID: 0c85eace04f8df543b9f9d08099cccac
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1828, y: 519}
+    spritePosition: {x: 2512, y: 867}
+  - name: Capa 247
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 234
+      y: 871
+      width: 68
+      height: 183
+    spriteID: 5a2af879d348cda44829db1cb97d17a3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 234, y: 871}
+    spritePosition: {x: 2197, y: 996}
+  - name: Capa 246
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 153
+      y: 1051
+      width: 46
+      height: 39
+    spriteID: 67d474fcf4d29044d8f70e590a4198b6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 153, y: 1051}
+    spritePosition: {x: 2222, y: 943}
+  - name: Capa 245
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1665
+      y: 1098
+      width: 138
+      height: 129
+    spriteID: b65f1d4b944192e418c07d6e241da501
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1665, y: 1098}
+    spritePosition: {x: 2067, y: 816}
+  - name: Capa 244
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1144
+      y: 871
+      width: 40
+      height: 127
+    spriteID: 3ea93128dd6193844bfeedf4ab3c47cb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1144, y: 871}
+    spritePosition: {x: 2206, y: 815}
+  - name: Capa 243
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1652
+      y: 296
+      width: 168
+      height: 201
+    spriteID: 04b99e53c98f2d049b1d4333089e889e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1652, y: 296}
+    spritePosition: {x: 2258, y: 823}
+  - name: Capa 242
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 761
+      y: 1540
+      width: 85
+      height: 98
+    spriteID: dae88c6aec73eed43994dbb90148d383
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 761, y: 1540}
+    spritePosition: {x: 2424, y: 809}
+  - name: Capa 241
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1800
+      y: 1376
+      width: 60
+      height: 104
+    spriteID: 4be178037efa3ae46b17bccb5b5d1920
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1800, y: 1376}
+    spritePosition: {x: 2451, y: 590}
+  - name: Capa 240
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1868
+      y: 1376
+      width: 59
+      height: 100
+    spriteID: 2c291391b24d7e34d9f494e32ab84b03
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1868, y: 1376}
+    spritePosition: {x: 2415, y: 708}
+  - name: Capa 239
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 420
+      y: 1289
+      width: 107
+      height: 73
+    spriteID: c73522da3cec44c44bd1232508962835
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 420, y: 1289}
+    spritePosition: {x: 2345, y: 621}
+  - name: Capa 238
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1811
+      y: 1098
+      width: 95
+      height: 177
+    spriteID: 2267883cbe5dd4d449d1d8fb482dc248
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1811, y: 1098}
+    spritePosition: {x: 2244, y: 691}
+  - name: Capa 237
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1134
+      y: 1098
+      width: 105
+      height: 193
+    spriteID: 550f478067a5a0940a6bc3e8ffa665ac
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1134, y: 1098}
+    spritePosition: {x: 2132, y: 620}
+  - name: Capa 236
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1828
+      y: 296
+      width: 149
+      height: 215
+    spriteID: 75090f5c2e2b6b5458395e52dbaeaf5d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1828, y: 296}
+    spritePosition: {x: 2194, y: 471}
+  - name: Capa 235
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1094
+      y: 1006
+      width: 41
+      height: 40
+    spriteID: 798bfd07a881a5d4ba27aef6cfd61a28
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1094, y: 1006}
+    spritePosition: {x: 2157, y: 436}
+  - name: Capa 234 copy
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 381
+      y: 1376
+      width: 75
+      height: 207
+    spriteID: 09ad70e6b6c0ccc42aaea7d9e15585cf
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 381, y: 1376}
+    spritePosition: {x: 1928, y: 535}
+  - name: Capa 234
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 987
+      y: 871
+      width: 48
+      height: 151
+    spriteID: a816e4560800da44da76f6fd77d80796
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 987, y: 871}
+    spritePosition: {x: 2137, y: 467}
+  - name: Capa 233
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 883
+      y: 709
+      width: 209
+      height: 125
+    spriteID: bdbb99cf065c69d4a96ee9dadf8b7b4e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 883, y: 709}
+    spritePosition: {x: 1942, y: 490}
+  - name: Capa 232
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1479
+      y: 1469
+      width: 87
+      height: 34
+    spriteID: c9d9314d3cecd3d428b0a3d0484aece3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1479, y: 1469}
+    spritePosition: {x: 1850, y: 507}
+  - name: Capa 231
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 169
+      y: 1376
+      width: 67
+      height: 260
+    spriteID: 318abf17ad5dd674b9a1b3d4a017c6c1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 169, y: 1376}
+    spritePosition: {x: 1793, y: 243}
+  - name: Capa 230
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1209
+      y: 215
+      width: 39
+      height: 40
+    spriteID: 51937e04214d0034c8e275be134c61fa
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1209, y: 215}
+    spritePosition: {x: 1799, y: 493}
+  - name: Capa 229
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1406
+      y: 1376
+      width: 65
+      height: 114
+    spriteID: 0881f430949df35438095d07e61e3b16
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1406, y: 1376}
+    spritePosition: {x: 1724, y: 386}
+  - name: Capa 228
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1985
+      y: 296
+      width: 56
+      height: 206
+    spriteID: 7e679ae7649e1b9479555aa3825e09cc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1985, y: 296}
+    spritePosition: {x: 1753, y: 505}
+  - name: Capa 227
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1043
+      y: 871
+      width: 43
+      height: 152
+    spriteID: d68d84fe444b3354abec3a4a1aef68ae
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1043, y: 871}
+    spritePosition: {x: 1645, y: 563}
+  - name: Capa 226
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1192
+      y: 871
+      width: 45
+      height: 109
+    spriteID: 8d437730c7ebd324093aad22c55bb6d5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1192, y: 871}
+    spritePosition: {x: 1650, y: 450}
+  - name: Capa 225
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1222
+      y: 296
+      width: 207
+      height: 188
+    spriteID: 51746a752aecb6f47a47ab8b7d88fc27
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1222, y: 296}
+    spritePosition: {x: 1460, y: 369}
+  - name: Capa 224
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 123
+      y: 1098
+      width: 123
+      height: 238
+    spriteID: a4dce45b7a91c6b4fa32742d7ca86f0b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 123, y: 1098}
+    spritePosition: {x: 1400, y: 370}
+  - name: Capa 223
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1658
+      y: 1376
+      width: 53
+      height: 128
+    spriteID: 222313e0c3fb8734f82c2ae7a1e66d45
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1658, y: 1376}
+    spritePosition: {x: 1324, y: 749}
+  - name: Capa 222
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1724
+      y: 871
+      width: 47
+      height: 64
+    spriteID: 8ce7665d36ee18a4187b3f27694b114a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1724, y: 871}
+    spritePosition: {x: 1344, y: 887}
+  - name: Capa 221
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 598
+      width: 308
+      height: 103
+    spriteID: 5a48529fe2b1a9d49bce8730e805bd23
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 598}
+    spritePosition: {x: 1041, y: 809}
+  - name: Capa 220
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 541
+      y: 1017
+      width: 76
+      height: 65
+    spriteID: e4edf8c9621f3734c9844ea9b273e13c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 541, y: 1017}
+    spritePosition: {x: 1075, y: 918}
+  - name: Capa 219
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1783
+      y: 505
+      width: 35
+      height: 39
+    spriteID: ee2bd68a506d45f42b96e76a0564d39d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1783, y: 505}
+    spritePosition: {x: 1039, y: 924}
+  - name: Capa 218
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 207
+      y: 1051
+      width: 16
+      height: 27
+    spriteID: 195a8d3d665ee794c93da495857af161
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 207, y: 1051}
+    spritePosition: {x: 1033, y: 910}
+  - name: Capa 217
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 985
+      y: 296
+      width: 229
+      height: 171
+    spriteID: 489ae7bc9359788439b09e860d235730
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 985, y: 296}
+    spritePosition: {x: 828, y: 960}
+  - name: Capa 216
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 472
+      y: 871
+      width: 61
+      height: 189
+    spriteID: 1622fedbfb006a643b75459a678b5565
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 472, y: 871}
+    spritePosition: {x: 1050, y: 1140}
+  - name: Capa 215
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1665
+      y: 1235
+      width: 124
+      height: 44
+    spriteID: 3c827a55ebfffdd4eb02dff4f5b5887f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1665, y: 1235}
+    spritePosition: {x: 1222, y: 1563}
+  - name: Capa 214
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1247
+      y: 1098
+      width: 287
+      height: 66
+    spriteID: 9aa3fe99b01bd0e4a94a032455ecb671
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1247, y: 1098}
+    spritePosition: {x: 1164, y: 1661}
+  - name: Capa 213
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 580
+      y: 1527
+      width: 87
+      height: 117
+    spriteID: c27211b4796a0fc4c8a9d735dfd1ef1c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 580, y: 1527}
+    spritePosition: {x: 1138, y: 1572}
+  - name: Capa 212
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1783
+      y: 552
+      width: 22
+      height: 24
+    spriteID: d57ef049634526546ba561b6a09019ab
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1783, y: 552}
+    spritePosition: {x: 1130, y: 1691}
+  - name: Capa 211
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1779
+      y: 871
+      width: 57
+      height: 52
+    spriteID: 233aa4c7eef444b45b405ffa282d62f2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1779, y: 871}
+    spritePosition: {x: 1413, y: 319}
+  - name: Capa 210
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1550
+      y: 709
+      width: 142
+      height: 149
+    spriteID: dd1ad5fc6621c8246a7a8187a0feade9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1550, y: 709}
+    spritePosition: {x: 1267, y: 341}
+  - name: Capa 209
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1257
+      y: 239
+      width: 92
+      height: 43
+    spriteID: 54cae4a2962b41f4ca8d9342446e0693
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1257, y: 239}
+    spritePosition: {x: 1326, y: 306}
+  - name: Capa 208
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1144
+      y: 1006
+      width: 40
+      height: 76
+    spriteID: c407e6a22f9b3294faaedc8d64ae17a3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1144, y: 1006}
+    spritePosition: {x: 1236, y: 480}
+  - name: Capa 207
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 709
+      width: 203
+      height: 154
+    spriteID: a3252c22d6a94234f8f3135ed95d812b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 709}
+    spritePosition: {x: 1048, y: 328}
+  - name: Capa 206
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1511
+      y: 929
+      width: 81
+      height: 45
+    spriteID: 9b038070f1694554ab62ab054a971ec2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1511, y: 929}
+    spritePosition: {x: 945, y: 343}
+  - name: Capa 205
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 207
+      y: 1086
+      width: 0
+      height: 0
+    spriteID: afa76a33f349f6d4cb897d7468989aa5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 207, y: 1086}
+    spritePosition: {x: 0, y: 3200}
+  - name: Capa 204
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1376
+      width: 78
+      height: 272
+    spriteID: b1b2cce61318cfc4782da5529e16f2c6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1376}
+    spritePosition: {x: 1028, y: 362}
+  - name: Capa 203
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 343
+      y: 1288
+      width: 63
+      height: 78
+    spriteID: c117e31351ef03c42a5d9c6a6554b758
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 343, y: 1288}
+    spritePosition: {x: 1007, y: 670}
+  - name: Capa 202
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1100
+      y: 709
+      width: 159
+      height: 145
+    spriteID: 21d4d02aad322d043899cc4756c7caf9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1100, y: 709}
+    spritePosition: {x: 872, y: 511}
+  - name: Capa 201
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1098
+      width: 111
+      height: 270
+    spriteID: fd7dd1a5a5a49f54aaf27dfbf611a46e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1098}
+    spritePosition: {x: 920, y: 654}
+  - name: Capa 200
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 310
+      y: 871
+      width: 73
+      height: 166
+    spriteID: 5423fb68ead1f0c4ab00cd548294c694
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 310, y: 871}
+    spritePosition: {x: 798, y: 666}
+  - name: Capa 199
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1700
+      y: 709
+      width: 165
+      height: 128
+    spriteID: 9159177f65e7ee34ba3be47e934be546
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1700, y: 709}
+    spritePosition: {x: 869, y: 824}
+  - name: Capa 198
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1914
+      y: 1098
+      width: 107
+      height: 153
+    spriteID: 2bd6f74ba85d33d44a4220a8addbb61f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1914, y: 1098}
+    spritePosition: {x: 775, y: 843}
+  - name: Capa 197
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 580
+      y: 1376
+      width: 100
+      height: 143
+    spriteID: 9fa5aee917da98947a663e8758e8d5dc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 580, y: 1376}
+    spritePosition: {x: 669, y: 848}
+  - name: Capa 196
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 930
+      y: 1028
+      width: 48
+      height: 51
+    spriteID: eb0d84fe93fd44542aa0868e94c3891c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 930, y: 1028}
+    spritePosition: {x: 739, y: 993}
+  - name: Capa 195
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1464
+      y: 187
+      width: 223
+      height: 79
+    spriteID: 6090104b60aa6934382bd6a8c936db45
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1464, y: 187}
+    spritePosition: {x: 520, y: 1012}
+  - name: Capa 194
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 575
+      y: 1098
+      width: 161
+      height: 165
+    spriteID: 738df2a66514c74498f7bbe958c84bf7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 575, y: 1098}
+    spritePosition: {x: 592, y: 1087}
+  - name: Capa 193
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 867
+      y: 1265
+      width: 33
+      height: 40
+    spriteID: 235f65ee0145bd64b9d19ed5e0cb96f3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 867, y: 1265}
+    spritePosition: {x: 729, y: 1040}
+  - name: Capa 192
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 778
+      y: 296
+      width: 199
+      height: 209
+    spriteID: 1c3cd814a2265c649803a552b6585a16
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 778, y: 296}
+    spritePosition: {x: 856, y: 1148}
+  - name: Capa 191
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 966
+      y: 1376
+      width: 91
+      height: 106
+    spriteID: b156df40810b51144a6e8f1318a5eb6a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 966, y: 1376}
+    spritePosition: {x: 1068, y: 1329}
+  - name: Capa 190
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 244
+      y: 1376
+      width: 129
+      height: 121
+    spriteID: 28ed30bd550f24c4aa058a129d913f2b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 244, y: 1376}
+    spritePosition: {x: 1147, y: 1435}
+  - name: Capa 189
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1935
+      y: 1376
+      width: 62
+      height: 93
+    spriteID: 08eb9f84ef593b248975a72a724013c0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1935, y: 1376}
+    spritePosition: {x: 747, y: 1070}
+  - name: Capa 188
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1043
+      y: 1031
+      width: 42
+      height: 46
+    spriteID: ec0ab2cb643b59348bc133308adbd3a9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1043, y: 1031}
+    spritePosition: {x: 813, y: 1135}
+  - name: Capa 187
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 541
+      y: 871
+      width: 76
+      height: 138
+    spriteID: d4938986cfc5597499900498498c5645
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 541, y: 871}
+    spritePosition: {x: 775, y: 1181}
+  - name: Capa 186
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 244
+      y: 1505
+      width: 126
+      height: 121
+    spriteID: 6224d186361b5364d82ac5c3dd019ba0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 244, y: 1505}
+    spritePosition: {x: 615, y: 1221}
+  - name: Capa 185
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1719
+      y: 1376
+      width: 73
+      height: 91
+    spriteID: 355ae7ec0b8d4bd4a8b9530d4a811362
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1719, y: 1376}
+    spritePosition: {x: 666, y: 1355}
+  - name: Capa 184
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1511
+      y: 871
+      width: 86
+      height: 50
+    spriteID: 6855e0642fb59394d8f4e94cd0ffd517
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1511, y: 871}
+    spritePosition: {x: 736, y: 1319}
+  - name: Capa 183
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1247
+      y: 1172
+      width: 109
+      height: 119
+    spriteID: 4dcbba02e4e66984b9b52153715ee3d0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1247, y: 1172}
+    spritePosition: {x: 825, y: 1320}
+  - name: Capa 182
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1267
+      y: 794
+      width: 169
+      height: 61
+    spriteID: e6bbffe8fbb0c6442bfa2d5e78ae7427
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1267, y: 794}
+    spritePosition: {x: 735, y: 1463}
+  - name: Capa 181
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 686
+      y: 871
+      width: 61
+      height: 142
+    spriteID: d8b49e9861f94594189c2a335edfb40b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 686, y: 871}
+    spritePosition: {x: 908, y: 1448}
+  - name: Capa 180
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 744
+      y: 1098
+      width: 161
+      height: 159
+    spriteID: 2c1fa14cf52c0e14eaa98c1769b068a3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 744, y: 1098}
+    spritePosition: {x: 979, y: 1435}
+  - name: Capa 179
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1310
+      y: 871
+      width: 54
+      height: 88
+    spriteID: dc41adff0679bae47a72604e567ac3a2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1310, y: 871}
+    spritePosition: {x: 958, y: 1592}
+  - name: Capa 178
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1605
+      y: 871
+      width: 58
+      height: 64
+    spriteID: 94f9b956e76cac449883f89f7818ed74
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1605, y: 871}
+    spritePosition: {x: 1130, y: 1717}
+  - name: Capa 177
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1652
+      y: 505
+      width: 123
+      height: 82
+    spriteID: 9bd60d7dce200df4f8680176e8187506
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1652, y: 505}
+    spritePosition: {x: 1012, y: 1641}
+  - name: Capa 176
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 254
+      y: 1288
+      width: 81
+      height: 73
+    spriteID: b81c2b9a906fabb4db792804d0515a3b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 254, y: 1288}
+    spritePosition: {x: 931, y: 1695}
+  - name: Capa 175
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 420
+      y: 1098
+      width: 147
+      height: 183
+    spriteID: 5fafa791a3a9f764fa5bb593b1c65bcb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 420, y: 1098}
+    spritePosition: {x: 440, y: 1638}
+  - name: Capa 174
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1671
+      y: 871
+      width: 45
+      height: 67
+    spriteID: acc72f94d922cc149836ee4141792644
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1671, y: 871}
+    spritePosition: {x: 486, y: 1826}
+  - name: Capa 173
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 744
+      y: 1265
+      width: 115
+      height: 97
+    spriteID: a6c44d8c9153d7e4a9d27b31c3ea544b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 744, y: 1265}
+    spritePosition: {x: 388, y: 1720}
+  - name: Capa 172
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 766
+      height: 586
+    spriteID: 667fd02c0b20789469a5e31f77d69e5e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 1598, y: 1212}
+  - name: Capa 171
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 625
+      y: 871
+      width: 53
+      height: 164
+    spriteID: e19a2c930bb9a2146bd0f45cb4e242b9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 625, y: 871}
+    spritePosition: {x: 2336, y: 1797}
+  - name: Capa 103
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1712
+      y: 4
+      width: 171
+      height: 245
+    spriteID: 55767c1d961666045a9972a482f235cb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1712, y: 4}
+    spritePosition: {x: 815, y: 2480}
+  - name: Capa 170
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 215
+      y: 1086
+      width: 0
+      height: 0
+    spriteID: f7388307d84fe1544a146c25a3a89e68
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 215, y: 1086}
+    spritePosition: {x: 0, y: 3200}
+  - name: Capa 169
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1209
+      y: 263
+      width: 38
+      height: 19
+    spriteID: 628b74f29fe245843b10e5e5eecae9e3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1209, y: 263}
+    spritePosition: {x: 2183, y: 2291}
+  - name: Capa 168
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 215
+      y: 709
+      width: 242
+      height: 128
+    spriteID: 066e16ebf2e392b4d862e70f790cf07a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 215, y: 709}
+    spritePosition: {x: 2216, y: 2314}
+  - name: Capa 167
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1174
+      y: 1376
+      width: 75
+      height: 119
+    spriteID: a31aab870ee54ed49b4b4c0c3fadff76
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1174, y: 1376}
+    spritePosition: {x: 2264, y: 2463}
+  - name: Capa 166
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1671
+      y: 946
+      width: 44
+      height: 30
+    spriteID: 6cbde12c90d3e604a963a01a71b27761
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1671, y: 946}
+    spritePosition: {x: 2184, y: 2472}
+  - name: Capa 165
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 681
+      y: 709
+      width: 194
+      height: 154
+    spriteID: b3933861d87099046b876ffab26989d6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 681, y: 709}
+    spritePosition: {x: 2091, y: 2488}
+  - name: Capa 164
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1442
+      y: 871
+      width: 61
+      height: 72
+    spriteID: fe6590525b2c78148975605640f9f325
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1442, y: 871}
+    spritePosition: {x: 2052, y: 2687}
+  - name: Capa 163
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 987
+      y: 1030
+      width: 46
+      height: 59
+    spriteID: 486f1c26113e4544fbdcc8b538f47445
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 987, y: 1030}
+    spritePosition: {x: 2045, y: 2631}
+  - name: Capa 162
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1437
+      y: 486
+      width: 177
+      height: 76
+    spriteID: 667ab4405c2d8124286c3f96b5b6d38f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1437, y: 486}
+    spritePosition: {x: 1857, y: 2698}
+  - name: Capa 161
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1444
+      y: 794
+      width: 96
+      height: 48
+    spriteID: c394627133737a74f81da718e60e8515
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1444, y: 794}
+    spritePosition: {x: 1743, y: 2723}
+  - name: Capa 160
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1257
+      y: 4
+      width: 199
+      height: 227
+    spriteID: 2f9c20e4e86be1c409225e5537b83527
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1257, y: 4}
+    spritePosition: {x: 1542, y: 2770}
+  - name: Capa 159
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 982
+      y: 215
+      width: 219
+      height: 61
+    spriteID: 149c501f92c381544884636d7f6838f0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 982, y: 215}
+    spritePosition: {x: 1500, y: 2718}
+  - name: Capa 158
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 818
+      y: 871
+      width: 55
+      height: 152
+    spriteID: 69fbd629a713994489112ee9c64e0d6b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 818, y: 871}
+    spritePosition: {x: 2153, y: 2313}
+  - name: Capa 157
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 871
+      width: 141
+      height: 219
+    spriteID: 3a9be1e1431aeda4ba911e5aa981a274
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 871}
+    spritePosition: {x: 1907, y: 2414}
+  - name: Capa 156
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1437
+      y: 296
+      width: 207
+      height: 182
+    spriteID: 155faf89551420142a25c47d1105140d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1437, y: 296}
+    spritePosition: {x: 1962, y: 2304}
+  - name: Capa 155
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 254
+      y: 1098
+      width: 158
+      height: 182
+    spriteID: 6f1127f75546b734f89909bd1d2556a8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 254, y: 1098}
+    spritePosition: {x: 2174, y: 1800}
+  - name: Capa 154
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 855
+      y: 1512
+      width: 99
+      height: 129
+    spriteID: de1c4df9ce12d4849ba2085581aab490
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 855, y: 1512}
+    spritePosition: {x: 2110, y: 2059}
+  - name: Capa 153
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 818
+      y: 1031
+      width: 52
+      height: 55
+    spriteID: 0b708ff9f3666e74e9a3027cd299c5c0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 818, y: 1031}
+    spritePosition: {x: 2122, y: 1995}
+  - name: Capa 152
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1542
+      y: 1098
+      width: 115
+      height: 160
+    spriteID: d8ff72e53284eed41b31d26dffe774e9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1542, y: 1098}
+    spritePosition: {x: 2056, y: 1817}
+  - name: Capa 151
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 913
+      y: 1098
+      width: 118
+      height: 205
+    spriteID: 6640f6832ba9b444d8a92705023a3638
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 913, y: 1098}
+    spritePosition: {x: 1990, y: 2046}
+  - name: Capa 150
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 913
+      y: 1311
+      width: 100
+      height: 46
+    spriteID: 305bd07883379d344890013ee50647dc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 913, y: 1311}
+    spritePosition: {x: 2022, y: 2009}
+  - name: Capa 149
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 688
+      y: 1600
+      width: 51
+      height: 48
+    spriteID: 71ea468a1860b7249813eddcae1a96c9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 688, y: 1600}
+    spritePosition: {x: 1967, y: 1977}
+  - name: Capa 148
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 464
+      y: 1523
+      width: 82
+      height: 125
+    spriteID: 437dad67b4b5f0542b34527082fc367c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 464, y: 1523}
+    spritePosition: {x: 1883, y: 1835}
+  - name: Capa 147
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 391
+      y: 1043
+      width: 48
+      height: 42
+    spriteID: 2cc511e05a836eb498e1a52fb7dcd008
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 391, y: 1043}
+    spritePosition: {x: 1897, y: 1790}
+  - name: Capa 146
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 688
+      y: 1376
+      width: 65
+      height: 216
+    spriteID: 10dcd055571a29f4d893dae63ce397aa
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 688, y: 1376}
+    spritePosition: {x: 1745, y: 1546}
+  - name: Capa 145
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1574
+      y: 1376
+      width: 76
+      height: 97
+    spriteID: e7f4c075ef07cf345b8f511b7d030a64
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1574, y: 1376}
+    spritePosition: {x: 1807, y: 1769}
+  - name: Capa 144
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1065
+      y: 1376
+      width: 101
+      height: 92
+    spriteID: d272cdd2a7a61a442bd9310aecd24fa9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1065, y: 1376}
+    spritePosition: {x: 1706, y: 1769}
+  - name: Capa 143
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1372
+      y: 871
+      width: 62
+      height: 73
+    spriteID: ff31182fd1b9e694f8122ec157eecc97
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1372, y: 871}
+    spritePosition: {x: 1607, y: 1848}
+  - name: Capa 142
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1327
+      y: 1376
+      width: 71
+      height: 107
+    spriteID: b23af726948bc0647800402a1f3fbb12
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1327, y: 1376}
+    spritePosition: {x: 1674, y: 1862}
+  - name: Capa 141
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 778
+      y: 513
+      width: 194
+      height: 73
+    spriteID: a0c8ccdf2ccf75d40bb265735313744b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 778, y: 513}
+    spritePosition: {x: 1768, y: 1934}
+  - name: Capa 140
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1094
+      y: 871
+      width: 42
+      height: 127
+    spriteID: 0aede94e42e748f41b1edea332818dd5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1094, y: 871}
+    spritePosition: {x: 1730, y: 1964}
+  - name: Capa 139
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 625
+      y: 1043
+      width: 46
+      height: 46
+    spriteID: b1f5fa94748e3ce4d8c0642666bff780
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 625, y: 1043}
+    spritePosition: {x: 1751, y: 2098}
+  - name: Capa 138
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1222
+      y: 492
+      width: 186
+      height: 78
+    spriteID: 1ddcafd1c82d3144ebecae86bf9d8fff
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1222, y: 492}
+    spritePosition: {x: 1813, y: 2101}
+  - name: Capa 137
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1245
+      y: 871
+      width: 57
+      height: 84
+    spriteID: 7d532a19ffb92004b8257e5e4f2c7a37
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1245, y: 871}
+    spritePosition: {x: 1939, y: 2202}
+  - name: Capa 136
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1117
+      y: 475
+      width: 93
+      height: 115
+    spriteID: f7c19eec3af17304c9b73c75d7732567
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1117, y: 475}
+    spritePosition: {x: 1861, y: 2294}
+  - name: Capa 135
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 985
+      y: 475
+      width: 124
+      height: 108
+    spriteID: 0dfbea79f56fac248853d43434dfcc2b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 985, y: 475}
+    spritePosition: {x: 1788, y: 2422}
+  - name: Capa 134
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 90
+      y: 1376
+      width: 71
+      height: 254
+    spriteID: ae3e66a1d38ee614ca51b68e2f0e13c3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 90, y: 1376}
+    spritePosition: {x: 1755, y: 2161}
+  - name: Capa 133
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1464
+      y: 4
+      width: 240
+      height: 175
+    spriteID: 3a607a7f994b46c45a66ca5041b51d64
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1464, y: 4}
+    spritePosition: {x: 1703, y: 2557}
+  - name: Capa 132
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 153
+      y: 871
+      width: 73
+      height: 172
+    spriteID: e5871282e2c486f4cb9a93201413c0df
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 153, y: 871}
+    spritePosition: {x: 1682, y: 2104}
+  - name: Capa 131
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1364
+      y: 1172
+      width: 109
+      height: 119
+    spriteID: 0004a69beba7522458500162df2f2360
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1364, y: 1172}
+    spritePosition: {x: 1674, y: 2438}
+  - name: Capa 130
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 310
+      y: 1045
+      width: 67
+      height: 43
+    spriteID: 4c5a7b49af82c104592c2fb8364e0b16
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 310, y: 1045}
+    spritePosition: {x: 1610, y: 2556}
+  - name: Capa 129
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1891
+      y: 4
+      width: 119
+      height: 280
+    spriteID: 651643de724be3b41bb0a1d2743ebfa7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1891, y: 4}
+    spritePosition: {x: 1582, y: 2280}
+  - name: Capa 128
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 575
+      y: 1271
+      width: 144
+      height: 92
+    spriteID: 9500c031b52131b44bddcc7e630899d1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 575, y: 1271}
+    spritePosition: {x: 1461, y: 2563}
+  - name: Capa 127
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 686
+      y: 1021
+      width: 58
+      height: 68
+    spriteID: 7f01460f70b1cbe418fcb10cf01d1bfc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 686, y: 1021}
+    spritePosition: {x: 1443, y: 2656}
+  - name: Capa 126
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 761
+      y: 1376
+      width: 86
+      height: 156
+    spriteID: c35087f89bbb8ff4bbbe4383d06d7f22
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 761, y: 1376}
+    spritePosition: {x: 1408, y: 2739}
+  - name: Capa 125
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 755
+      y: 1036
+      width: 47
+      height: 53
+    spriteID: d154100dfb7d58142a84a4b29c182f1c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 755, y: 1036}
+    spritePosition: {x: 1397, y: 2624}
+  - name: Capa 124
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1479
+      y: 1376
+      width: 87
+      height: 85
+    spriteID: d558e6793100fda4c87be34a7fb4497c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1479, y: 1376}
+    spritePosition: {x: 1387, y: 2427}
+  - name: Capa 123
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1039
+      y: 1098
+      width: 87
+      height: 258
+    spriteID: 6901d820739f0da41b39a4b4d580b1c4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1039, y: 1098}
+    spritePosition: {x: 1287, y: 2142}
+  - name: Capa 122
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 381
+      y: 1591
+      width: 56
+      height: 56
+    spriteID: ed822ba608cb9044daf7e76bb6b56683
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 381, y: 1591}
+    spritePosition: {x: 1316, y: 2501}
+  - name: Capa 121
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 930
+      y: 871
+      width: 49
+      height: 149
+    spriteID: 7d1b0acf2a7c09b46af0918d2a57d500
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 930, y: 871}
+    spritePosition: {x: 1356, y: 2512}
+  - name: Capa 120
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 982
+      y: 4
+      width: 267
+      height: 203
+    spriteID: 54482e8a44db87241b9c188c349785ba
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 982, y: 4}
+    spritePosition: {x: 1130, y: 2689}
+  - name: Capa 119
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1481
+      y: 1172
+      width: 52
+      height: 98
+    spriteID: de6cd0edf7d4bc948a48fe6a5085c688
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1481, y: 1172}
+    spritePosition: {x: 1272, y: 2429}
+  - name: Capa 118
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 855
+      y: 1376
+      width: 103
+      height: 128
+    spriteID: 9f535dd7e53ba6142b565d860503a962
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 855, y: 1376}
+    spritePosition: {x: 1193, y: 2304}
+  - name: Capa 117
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1873
+      y: 709
+      width: 124
+      height: 149
+    spriteID: 07d25b079990fcb4bb55faccb4082b45
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1873, y: 709}
+    spritePosition: {x: 1193, y: 2538}
+  - name: Capa 116
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 391
+      y: 871
+      width: 73
+      height: 164
+    spriteID: e39f1fa102138da45bfc602fcef3ffc2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 391, y: 871}
+    spritePosition: {x: 1145, y: 2435}
+  - name: Capa 115
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1985
+      y: 510
+      width: 54
+      height: 71
+    spriteID: 1449450ece3f209438aa576d22b140df
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1985, y: 510}
+    spritePosition: {x: 1132, y: 2598}
+  - name: Capa 114
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 464
+      y: 1376
+      width: 108
+      height: 139
+    spriteID: ffaab1f133ca607458a8bbeb2faa6463
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 464, y: 1376}
+    spritePosition: {x: 1039, y: 2686}
+  - name: Capa 113
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1267
+      y: 709
+      width: 275
+      height: 77
+    spriteID: bb940635201c01d4bb1cee53f375ca7a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1267, y: 709}
+    spritePosition: {x: 861, y: 2617}
+  - name: Capa 104
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 223
+      y: 1086
+      width: 0
+      height: 0
+    spriteID: 43182f84ab2e2a84488f4396fecef532
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 223, y: 1086}
+    spritePosition: {x: 0, y: 3200}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings: []
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: Carpeta 6
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 1215329594dd4d040a0eb8a39f7e7bb6
+    layerID: 278
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: Capa 253
+    spriteName: Capa 253
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 4cb793234cfe451448be45836b638cd8
+    layerID: 277
+    mosaicPosition: {x: 778, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 252
+    spriteName: Capa 252
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 817a107a93401e34b8128b57c42ac117
+    layerID: 276
+    mosaicPosition: {x: 881, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 251
+    spriteName: Capa 251
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 15015ae34722bf24596ac52b1a11e3bc
+    layerID: 275
+    mosaicPosition: {x: 465, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 250
+    spriteName: Capa 250
+    isGroup: 0
+    parentIndex: 0
+    spriteID: ec5ed19ee2340f14ea37e9a77a750188
+    layerID: 274
+    mosaicPosition: {x: 1257, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 249
+    spriteName: Capa 249
+    isGroup: 0
+    parentIndex: 0
+    spriteID: a73aa17fc4f3517469d09a4b8978edac
+    layerID: 273
+    mosaicPosition: {x: 755, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 248
+    spriteName: Capa 248
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0c85eace04f8df543b9f9d08099cccac
+    layerID: 272
+    mosaicPosition: {x: 1828, y: 519}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 247
+    spriteName: Capa 247
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 5a2af879d348cda44829db1cb97d17a3
+    layerID: 271
+    mosaicPosition: {x: 234, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 246
+    spriteName: Capa 246
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 67d474fcf4d29044d8f70e590a4198b6
+    layerID: 270
+    mosaicPosition: {x: 153, y: 1051}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 245
+    spriteName: Capa 245
+    isGroup: 0
+    parentIndex: 0
+    spriteID: b65f1d4b944192e418c07d6e241da501
+    layerID: 269
+    mosaicPosition: {x: 1665, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 244
+    spriteName: Capa 244
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 3ea93128dd6193844bfeedf4ab3c47cb
+    layerID: 268
+    mosaicPosition: {x: 1144, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 243
+    spriteName: Capa 243
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 04b99e53c98f2d049b1d4333089e889e
+    layerID: 267
+    mosaicPosition: {x: 1652, y: 296}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 242
+    spriteName: Capa 242
+    isGroup: 0
+    parentIndex: 0
+    spriteID: dae88c6aec73eed43994dbb90148d383
+    layerID: 266
+    mosaicPosition: {x: 761, y: 1540}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 241
+    spriteName: Capa 241
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 4be178037efa3ae46b17bccb5b5d1920
+    layerID: 265
+    mosaicPosition: {x: 1800, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 240
+    spriteName: Capa 240
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 2c291391b24d7e34d9f494e32ab84b03
+    layerID: 264
+    mosaicPosition: {x: 1868, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 239
+    spriteName: Capa 239
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c73522da3cec44c44bd1232508962835
+    layerID: 263
+    mosaicPosition: {x: 420, y: 1289}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 238
+    spriteName: Capa 238
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 2267883cbe5dd4d449d1d8fb482dc248
+    layerID: 262
+    mosaicPosition: {x: 1811, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 237
+    spriteName: Capa 237
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 550f478067a5a0940a6bc3e8ffa665ac
+    layerID: 261
+    mosaicPosition: {x: 1134, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 236
+    spriteName: Capa 236
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 75090f5c2e2b6b5458395e52dbaeaf5d
+    layerID: 260
+    mosaicPosition: {x: 1828, y: 296}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 235
+    spriteName: Capa 235
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 798bfd07a881a5d4ba27aef6cfd61a28
+    layerID: 259
+    mosaicPosition: {x: 1094, y: 1006}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 234 copy
+    spriteName: Capa 234 copy
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 09ad70e6b6c0ccc42aaea7d9e15585cf
+    layerID: 441
+    mosaicPosition: {x: 381, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 234
+    spriteName: Capa 234
+    isGroup: 0
+    parentIndex: 0
+    spriteID: a816e4560800da44da76f6fd77d80796
+    layerID: 258
+    mosaicPosition: {x: 987, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 233
+    spriteName: Capa 233
+    isGroup: 0
+    parentIndex: 0
+    spriteID: bdbb99cf065c69d4a96ee9dadf8b7b4e
+    layerID: 257
+    mosaicPosition: {x: 883, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 232
+    spriteName: Capa 232
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c9d9314d3cecd3d428b0a3d0484aece3
+    layerID: 256
+    mosaicPosition: {x: 1479, y: 1469}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 231
+    spriteName: Capa 231
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 318abf17ad5dd674b9a1b3d4a017c6c1
+    layerID: 255
+    mosaicPosition: {x: 169, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 230
+    spriteName: Capa 230
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 51937e04214d0034c8e275be134c61fa
+    layerID: 254
+    mosaicPosition: {x: 1209, y: 215}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 229
+    spriteName: Capa 229
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0881f430949df35438095d07e61e3b16
+    layerID: 253
+    mosaicPosition: {x: 1406, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 228
+    spriteName: Capa 228
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 7e679ae7649e1b9479555aa3825e09cc
+    layerID: 252
+    mosaicPosition: {x: 1985, y: 296}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 227
+    spriteName: Capa 227
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d68d84fe444b3354abec3a4a1aef68ae
+    layerID: 251
+    mosaicPosition: {x: 1043, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 226
+    spriteName: Capa 226
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 8d437730c7ebd324093aad22c55bb6d5
+    layerID: 250
+    mosaicPosition: {x: 1192, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 225
+    spriteName: Capa 225
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 51746a752aecb6f47a47ab8b7d88fc27
+    layerID: 249
+    mosaicPosition: {x: 1222, y: 296}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 224
+    spriteName: Capa 224
+    isGroup: 0
+    parentIndex: 0
+    spriteID: a4dce45b7a91c6b4fa32742d7ca86f0b
+    layerID: 248
+    mosaicPosition: {x: 123, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 223
+    spriteName: Capa 223
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 222313e0c3fb8734f82c2ae7a1e66d45
+    layerID: 247
+    mosaicPosition: {x: 1658, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 222
+    spriteName: Capa 222
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 8ce7665d36ee18a4187b3f27694b114a
+    layerID: 246
+    mosaicPosition: {x: 1724, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 221
+    spriteName: Capa 221
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 5a48529fe2b1a9d49bce8730e805bd23
+    layerID: 245
+    mosaicPosition: {x: 4, y: 598}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 220
+    spriteName: Capa 220
+    isGroup: 0
+    parentIndex: 0
+    spriteID: e4edf8c9621f3734c9844ea9b273e13c
+    layerID: 244
+    mosaicPosition: {x: 541, y: 1017}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 219
+    spriteName: Capa 219
+    isGroup: 0
+    parentIndex: 0
+    spriteID: ee2bd68a506d45f42b96e76a0564d39d
+    layerID: 243
+    mosaicPosition: {x: 1783, y: 505}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 218
+    spriteName: Capa 218
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 195a8d3d665ee794c93da495857af161
+    layerID: 242
+    mosaicPosition: {x: 207, y: 1051}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 217
+    spriteName: Capa 217
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 489ae7bc9359788439b09e860d235730
+    layerID: 241
+    mosaicPosition: {x: 985, y: 296}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 216
+    spriteName: Capa 216
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 1622fedbfb006a643b75459a678b5565
+    layerID: 240
+    mosaicPosition: {x: 472, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 215
+    spriteName: Capa 215
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 3c827a55ebfffdd4eb02dff4f5b5887f
+    layerID: 239
+    mosaicPosition: {x: 1665, y: 1235}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 214
+    spriteName: Capa 214
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9aa3fe99b01bd0e4a94a032455ecb671
+    layerID: 238
+    mosaicPosition: {x: 1247, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 213
+    spriteName: Capa 213
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c27211b4796a0fc4c8a9d735dfd1ef1c
+    layerID: 237
+    mosaicPosition: {x: 580, y: 1527}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 212
+    spriteName: Capa 212
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d57ef049634526546ba561b6a09019ab
+    layerID: 236
+    mosaicPosition: {x: 1783, y: 552}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 211
+    spriteName: Capa 211
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 233aa4c7eef444b45b405ffa282d62f2
+    layerID: 235
+    mosaicPosition: {x: 1779, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 210
+    spriteName: Capa 210
+    isGroup: 0
+    parentIndex: 0
+    spriteID: dd1ad5fc6621c8246a7a8187a0feade9
+    layerID: 234
+    mosaicPosition: {x: 1550, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 209
+    spriteName: Capa 209
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 54cae4a2962b41f4ca8d9342446e0693
+    layerID: 233
+    mosaicPosition: {x: 1257, y: 239}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 208
+    spriteName: Capa 208
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c407e6a22f9b3294faaedc8d64ae17a3
+    layerID: 232
+    mosaicPosition: {x: 1144, y: 1006}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 207
+    spriteName: Capa 207
+    isGroup: 0
+    parentIndex: 0
+    spriteID: a3252c22d6a94234f8f3135ed95d812b
+    layerID: 231
+    mosaicPosition: {x: 4, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 206
+    spriteName: Capa 206
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9b038070f1694554ab62ab054a971ec2
+    layerID: 230
+    mosaicPosition: {x: 1511, y: 929}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 205
+    spriteName: Capa 205
+    isGroup: 0
+    parentIndex: 0
+    spriteID: afa76a33f349f6d4cb897d7468989aa5
+    layerID: 229
+    mosaicPosition: {x: 207, y: 1086}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 204
+    spriteName: Capa 204
+    isGroup: 0
+    parentIndex: 0
+    spriteID: b1b2cce61318cfc4782da5529e16f2c6
+    layerID: 228
+    mosaicPosition: {x: 4, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 203
+    spriteName: Capa 203
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c117e31351ef03c42a5d9c6a6554b758
+    layerID: 227
+    mosaicPosition: {x: 343, y: 1288}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 202
+    spriteName: Capa 202
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 21d4d02aad322d043899cc4756c7caf9
+    layerID: 226
+    mosaicPosition: {x: 1100, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 201
+    spriteName: Capa 201
+    isGroup: 0
+    parentIndex: 0
+    spriteID: fd7dd1a5a5a49f54aaf27dfbf611a46e
+    layerID: 225
+    mosaicPosition: {x: 4, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 200
+    spriteName: Capa 200
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 5423fb68ead1f0c4ab00cd548294c694
+    layerID: 224
+    mosaicPosition: {x: 310, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 199
+    spriteName: Capa 199
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9159177f65e7ee34ba3be47e934be546
+    layerID: 223
+    mosaicPosition: {x: 1700, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 198
+    spriteName: Capa 198
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 2bd6f74ba85d33d44a4220a8addbb61f
+    layerID: 222
+    mosaicPosition: {x: 1914, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 197
+    spriteName: Capa 197
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9fa5aee917da98947a663e8758e8d5dc
+    layerID: 221
+    mosaicPosition: {x: 580, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 196
+    spriteName: Capa 196
+    isGroup: 0
+    parentIndex: 0
+    spriteID: eb0d84fe93fd44542aa0868e94c3891c
+    layerID: 220
+    mosaicPosition: {x: 930, y: 1028}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 195
+    spriteName: Capa 195
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 6090104b60aa6934382bd6a8c936db45
+    layerID: 219
+    mosaicPosition: {x: 1464, y: 187}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 194
+    spriteName: Capa 194
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 738df2a66514c74498f7bbe958c84bf7
+    layerID: 218
+    mosaicPosition: {x: 575, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 193
+    spriteName: Capa 193
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 235f65ee0145bd64b9d19ed5e0cb96f3
+    layerID: 217
+    mosaicPosition: {x: 867, y: 1265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 192
+    spriteName: Capa 192
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 1c3cd814a2265c649803a552b6585a16
+    layerID: 216
+    mosaicPosition: {x: 778, y: 296}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 191
+    spriteName: Capa 191
+    isGroup: 0
+    parentIndex: 0
+    spriteID: b156df40810b51144a6e8f1318a5eb6a
+    layerID: 215
+    mosaicPosition: {x: 966, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 190
+    spriteName: Capa 190
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 28ed30bd550f24c4aa058a129d913f2b
+    layerID: 214
+    mosaicPosition: {x: 244, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 189
+    spriteName: Capa 189
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 08eb9f84ef593b248975a72a724013c0
+    layerID: 212
+    mosaicPosition: {x: 1935, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 188
+    spriteName: Capa 188
+    isGroup: 0
+    parentIndex: 0
+    spriteID: ec0ab2cb643b59348bc133308adbd3a9
+    layerID: 211
+    mosaicPosition: {x: 1043, y: 1031}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 187
+    spriteName: Capa 187
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d4938986cfc5597499900498498c5645
+    layerID: 210
+    mosaicPosition: {x: 541, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 186
+    spriteName: Capa 186
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 6224d186361b5364d82ac5c3dd019ba0
+    layerID: 209
+    mosaicPosition: {x: 244, y: 1505}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 185
+    spriteName: Capa 185
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 355ae7ec0b8d4bd4a8b9530d4a811362
+    layerID: 208
+    mosaicPosition: {x: 1719, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 184
+    spriteName: Capa 184
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 6855e0642fb59394d8f4e94cd0ffd517
+    layerID: 207
+    mosaicPosition: {x: 1511, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 183
+    spriteName: Capa 183
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 4dcbba02e4e66984b9b52153715ee3d0
+    layerID: 206
+    mosaicPosition: {x: 1247, y: 1172}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 182
+    spriteName: Capa 182
+    isGroup: 0
+    parentIndex: 0
+    spriteID: e6bbffe8fbb0c6442bfa2d5e78ae7427
+    layerID: 205
+    mosaicPosition: {x: 1267, y: 794}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 181
+    spriteName: Capa 181
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d8b49e9861f94594189c2a335edfb40b
+    layerID: 204
+    mosaicPosition: {x: 686, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 180
+    spriteName: Capa 180
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 2c1fa14cf52c0e14eaa98c1769b068a3
+    layerID: 203
+    mosaicPosition: {x: 744, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 179
+    spriteName: Capa 179
+    isGroup: 0
+    parentIndex: 0
+    spriteID: dc41adff0679bae47a72604e567ac3a2
+    layerID: 202
+    mosaicPosition: {x: 1310, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 178
+    spriteName: Capa 178
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 94f9b956e76cac449883f89f7818ed74
+    layerID: 201
+    mosaicPosition: {x: 1605, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 177
+    spriteName: Capa 177
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9bd60d7dce200df4f8680176e8187506
+    layerID: 200
+    mosaicPosition: {x: 1652, y: 505}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 176
+    spriteName: Capa 176
+    isGroup: 0
+    parentIndex: 0
+    spriteID: b81c2b9a906fabb4db792804d0515a3b
+    layerID: 199
+    mosaicPosition: {x: 254, y: 1288}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 175
+    spriteName: Capa 175
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 5fafa791a3a9f764fa5bb593b1c65bcb
+    layerID: 198
+    mosaicPosition: {x: 420, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 174
+    spriteName: Capa 174
+    isGroup: 0
+    parentIndex: 0
+    spriteID: acc72f94d922cc149836ee4141792644
+    layerID: 197
+    mosaicPosition: {x: 1671, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 173
+    spriteName: Capa 173
+    isGroup: 0
+    parentIndex: 0
+    spriteID: a6c44d8c9153d7e4a9d27b31c3ea544b
+    layerID: 196
+    mosaicPosition: {x: 744, y: 1265}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 172
+    spriteName: Capa 172
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 667fd02c0b20789469a5e31f77d69e5e
+    layerID: 195
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 171
+    spriteName: Capa 171
+    isGroup: 0
+    parentIndex: 0
+    spriteID: e19a2c930bb9a2146bd0f45cb4e242b9
+    layerID: 194
+    mosaicPosition: {x: 625, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 103
+    spriteName: Capa 103
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 55767c1d961666045a9972a482f235cb
+    layerID: 115
+    mosaicPosition: {x: 1712, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 170
+    spriteName: Capa 170
+    isGroup: 0
+    parentIndex: 0
+    spriteID: f7388307d84fe1544a146c25a3a89e68
+    layerID: 193
+    mosaicPosition: {x: 215, y: 1086}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 169
+    spriteName: Capa 169
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 628b74f29fe245843b10e5e5eecae9e3
+    layerID: 192
+    mosaicPosition: {x: 1209, y: 263}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 168
+    spriteName: Capa 168
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 066e16ebf2e392b4d862e70f790cf07a
+    layerID: 191
+    mosaicPosition: {x: 215, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 167
+    spriteName: Capa 167
+    isGroup: 0
+    parentIndex: 0
+    spriteID: a31aab870ee54ed49b4b4c0c3fadff76
+    layerID: 190
+    mosaicPosition: {x: 1174, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 166
+    spriteName: Capa 166
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 6cbde12c90d3e604a963a01a71b27761
+    layerID: 189
+    mosaicPosition: {x: 1671, y: 946}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 165
+    spriteName: Capa 165
+    isGroup: 0
+    parentIndex: 0
+    spriteID: b3933861d87099046b876ffab26989d6
+    layerID: 188
+    mosaicPosition: {x: 681, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 164
+    spriteName: Capa 164
+    isGroup: 0
+    parentIndex: 0
+    spriteID: fe6590525b2c78148975605640f9f325
+    layerID: 187
+    mosaicPosition: {x: 1442, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 163
+    spriteName: Capa 163
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 486f1c26113e4544fbdcc8b538f47445
+    layerID: 186
+    mosaicPosition: {x: 987, y: 1030}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 162
+    spriteName: Capa 162
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 667ab4405c2d8124286c3f96b5b6d38f
+    layerID: 184
+    mosaicPosition: {x: 1437, y: 486}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 161
+    spriteName: Capa 161
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c394627133737a74f81da718e60e8515
+    layerID: 183
+    mosaicPosition: {x: 1444, y: 794}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 160
+    spriteName: Capa 160
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 2f9c20e4e86be1c409225e5537b83527
+    layerID: 182
+    mosaicPosition: {x: 1257, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 159
+    spriteName: Capa 159
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 149c501f92c381544884636d7f6838f0
+    layerID: 181
+    mosaicPosition: {x: 982, y: 215}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 158
+    spriteName: Capa 158
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 69fbd629a713994489112ee9c64e0d6b
+    layerID: 180
+    mosaicPosition: {x: 818, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 157
+    spriteName: Capa 157
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 3a9be1e1431aeda4ba911e5aa981a274
+    layerID: 179
+    mosaicPosition: {x: 4, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 156
+    spriteName: Capa 156
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 155faf89551420142a25c47d1105140d
+    layerID: 178
+    mosaicPosition: {x: 1437, y: 296}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 155
+    spriteName: Capa 155
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 6f1127f75546b734f89909bd1d2556a8
+    layerID: 177
+    mosaicPosition: {x: 254, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 154
+    spriteName: Capa 154
+    isGroup: 0
+    parentIndex: 0
+    spriteID: de1c4df9ce12d4849ba2085581aab490
+    layerID: 176
+    mosaicPosition: {x: 855, y: 1512}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 153
+    spriteName: Capa 153
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0b708ff9f3666e74e9a3027cd299c5c0
+    layerID: 175
+    mosaicPosition: {x: 818, y: 1031}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 152
+    spriteName: Capa 152
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d8ff72e53284eed41b31d26dffe774e9
+    layerID: 174
+    mosaicPosition: {x: 1542, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 151
+    spriteName: Capa 151
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 6640f6832ba9b444d8a92705023a3638
+    layerID: 173
+    mosaicPosition: {x: 913, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 150
+    spriteName: Capa 150
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 305bd07883379d344890013ee50647dc
+    layerID: 172
+    mosaicPosition: {x: 913, y: 1311}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 149
+    spriteName: Capa 149
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 71ea468a1860b7249813eddcae1a96c9
+    layerID: 171
+    mosaicPosition: {x: 688, y: 1600}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 148
+    spriteName: Capa 148
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 437dad67b4b5f0542b34527082fc367c
+    layerID: 170
+    mosaicPosition: {x: 464, y: 1523}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 147
+    spriteName: Capa 147
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 2cc511e05a836eb498e1a52fb7dcd008
+    layerID: 169
+    mosaicPosition: {x: 391, y: 1043}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 146
+    spriteName: Capa 146
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 10dcd055571a29f4d893dae63ce397aa
+    layerID: 168
+    mosaicPosition: {x: 688, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 145
+    spriteName: Capa 145
+    isGroup: 0
+    parentIndex: 0
+    spriteID: e7f4c075ef07cf345b8f511b7d030a64
+    layerID: 167
+    mosaicPosition: {x: 1574, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 144
+    spriteName: Capa 144
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d272cdd2a7a61a442bd9310aecd24fa9
+    layerID: 166
+    mosaicPosition: {x: 1065, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 143
+    spriteName: Capa 143
+    isGroup: 0
+    parentIndex: 0
+    spriteID: ff31182fd1b9e694f8122ec157eecc97
+    layerID: 165
+    mosaicPosition: {x: 1372, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 142
+    spriteName: Capa 142
+    isGroup: 0
+    parentIndex: 0
+    spriteID: b23af726948bc0647800402a1f3fbb12
+    layerID: 164
+    mosaicPosition: {x: 1327, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 141
+    spriteName: Capa 141
+    isGroup: 0
+    parentIndex: 0
+    spriteID: a0c8ccdf2ccf75d40bb265735313744b
+    layerID: 163
+    mosaicPosition: {x: 778, y: 513}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 140
+    spriteName: Capa 140
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0aede94e42e748f41b1edea332818dd5
+    layerID: 162
+    mosaicPosition: {x: 1094, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 139
+    spriteName: Capa 139
+    isGroup: 0
+    parentIndex: 0
+    spriteID: b1f5fa94748e3ce4d8c0642666bff780
+    layerID: 161
+    mosaicPosition: {x: 625, y: 1043}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 138
+    spriteName: Capa 138
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 1ddcafd1c82d3144ebecae86bf9d8fff
+    layerID: 160
+    mosaicPosition: {x: 1222, y: 492}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 137
+    spriteName: Capa 137
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 7d532a19ffb92004b8257e5e4f2c7a37
+    layerID: 159
+    mosaicPosition: {x: 1245, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 136
+    spriteName: Capa 136
+    isGroup: 0
+    parentIndex: 0
+    spriteID: f7c19eec3af17304c9b73c75d7732567
+    layerID: 158
+    mosaicPosition: {x: 1117, y: 475}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 135
+    spriteName: Capa 135
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0dfbea79f56fac248853d43434dfcc2b
+    layerID: 157
+    mosaicPosition: {x: 985, y: 475}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 134
+    spriteName: Capa 134
+    isGroup: 0
+    parentIndex: 0
+    spriteID: ae3e66a1d38ee614ca51b68e2f0e13c3
+    layerID: 156
+    mosaicPosition: {x: 90, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 133
+    spriteName: Capa 133
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 3a607a7f994b46c45a66ca5041b51d64
+    layerID: 155
+    mosaicPosition: {x: 1464, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 132
+    spriteName: Capa 132
+    isGroup: 0
+    parentIndex: 0
+    spriteID: e5871282e2c486f4cb9a93201413c0df
+    layerID: 154
+    mosaicPosition: {x: 153, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 131
+    spriteName: Capa 131
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0004a69beba7522458500162df2f2360
+    layerID: 153
+    mosaicPosition: {x: 1364, y: 1172}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 130
+    spriteName: Capa 130
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 4c5a7b49af82c104592c2fb8364e0b16
+    layerID: 152
+    mosaicPosition: {x: 310, y: 1045}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 129
+    spriteName: Capa 129
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 651643de724be3b41bb0a1d2743ebfa7
+    layerID: 151
+    mosaicPosition: {x: 1891, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 128
+    spriteName: Capa 128
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9500c031b52131b44bddcc7e630899d1
+    layerID: 150
+    mosaicPosition: {x: 575, y: 1271}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 127
+    spriteName: Capa 127
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 7f01460f70b1cbe418fcb10cf01d1bfc
+    layerID: 149
+    mosaicPosition: {x: 686, y: 1021}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 126
+    spriteName: Capa 126
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c35087f89bbb8ff4bbbe4383d06d7f22
+    layerID: 148
+    mosaicPosition: {x: 761, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 125
+    spriteName: Capa 125
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d154100dfb7d58142a84a4b29c182f1c
+    layerID: 147
+    mosaicPosition: {x: 755, y: 1036}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 124
+    spriteName: Capa 124
+    isGroup: 0
+    parentIndex: 0
+    spriteID: d558e6793100fda4c87be34a7fb4497c
+    layerID: 146
+    mosaicPosition: {x: 1479, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 123
+    spriteName: Capa 123
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 6901d820739f0da41b39a4b4d580b1c4
+    layerID: 145
+    mosaicPosition: {x: 1039, y: 1098}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 122
+    spriteName: Capa 122
+    isGroup: 0
+    parentIndex: 0
+    spriteID: ed822ba608cb9044daf7e76bb6b56683
+    layerID: 144
+    mosaicPosition: {x: 381, y: 1591}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 121
+    spriteName: Capa 121
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 7d1b0acf2a7c09b46af0918d2a57d500
+    layerID: 143
+    mosaicPosition: {x: 930, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 120
+    spriteName: Capa 120
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 54482e8a44db87241b9c188c349785ba
+    layerID: 142
+    mosaicPosition: {x: 982, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 119
+    spriteName: Capa 119
+    isGroup: 0
+    parentIndex: 0
+    spriteID: de6cd0edf7d4bc948a48fe6a5085c688
+    layerID: 141
+    mosaicPosition: {x: 1481, y: 1172}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 118
+    spriteName: Capa 118
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9f535dd7e53ba6142b565d860503a962
+    layerID: 140
+    mosaicPosition: {x: 855, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 117
+    spriteName: Capa 117
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 07d25b079990fcb4bb55faccb4082b45
+    layerID: 139
+    mosaicPosition: {x: 1873, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 116
+    spriteName: Capa 116
+    isGroup: 0
+    parentIndex: 0
+    spriteID: e39f1fa102138da45bfc602fcef3ffc2
+    layerID: 138
+    mosaicPosition: {x: 391, y: 871}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 115
+    spriteName: Capa 115
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 1449450ece3f209438aa576d22b140df
+    layerID: 137
+    mosaicPosition: {x: 1985, y: 510}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 114
+    spriteName: Capa 114
+    isGroup: 0
+    parentIndex: 0
+    spriteID: ffaab1f133ca607458a8bbeb2faa6463
+    layerID: 136
+    mosaicPosition: {x: 464, y: 1376}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 113
+    spriteName: Capa 113
+    isGroup: 0
+    parentIndex: 0
+    spriteID: bb940635201c01d4bb1cee53f375ca7a
+    layerID: 135
+    mosaicPosition: {x: 1267, y: 709}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Capa 104
+    spriteName: Capa 104
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 43182f84ab2e2a84488f4396fecef532
+    layerID: 120
+    mosaicPosition: {x: 223, y: 1086}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []
